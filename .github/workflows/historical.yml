@@ -1,0 +1,40 @@
+name: Historical pandas Linux musl controls
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  build:
+    name: ${{ matrix.arm }}
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - arm: Released Cython 3.2.9
+            revision: 3.2.9
+          - arm: Released Cython 3.3.0
+            revision: 3.3.0
+          - arm: Released Cython 3.3.0 with pandas fix
+            revision: 3.3.0
+            fix: "1"
+          - arm: Comparison change parent
+            revision: d5430391c9b5e67b2d79b391422c1f4f216a42b8
+          - arm: Comparison change
+            revision: 46e961eeed1c4c3206dce21377edccfbb57577eb
+          - arm: Comparison change with pandas fix
+            revision: 46e961eeed1c4c3206dce21377edccfbb57577eb
+            fix: "1"
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Build with pinned historical toolchain and compiler wheel
+        env:
+          REVISION: ${{ matrix.revision }}
+          APPLY_PANDAS_FIX: ${{ matrix.fix || '0' }}
+        run: |
+          docker build --iidfile "$RUNNER_TEMP/image-id" -f demo/Dockerfile .
+          file=$(python3 demo/fetch_arm.py "$REVISION" "$RUNNER_TEMP/case")
+          docker run --rm --network none -e APPLY_PANDAS_FIX -v "$PWD:/consumer:ro" \
+            -v "$RUNNER_TEMP/case:/case:ro" -w /consumer "$(cat "$RUNNER_TEMP/image-id")" \
+            sh demo/compare.sh "/case/$file"

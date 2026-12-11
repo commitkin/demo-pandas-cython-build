@@ -1,0 +1,4 @@
+[project]
+name = "pandas-source-build-replay"
+version = "0"
+dependencies = ["Cython>3.1.0,<4"]
