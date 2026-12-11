@@ -18,11 +18,11 @@ jobs:
             revision: 3.3.0
             fix: "1"
           - arm: Comparison change parent
-            revision: d5430391c9b5e67b2d79b391422c1f4f216a42b8
+            revision: 651d9142a432432276ce5451ead953d2c78e6c11
           - arm: Comparison change
-            revision: 46e961eeed1c4c3206dce21377edccfbb57577eb
+            revision: 69b400dc6ce7c709eb6ae7cf2963f50b5a73c656
           - arm: Comparison change with pandas fix
-            revision: 46e961eeed1c4c3206dce21377edccfbb57577eb
+            revision: 69b400dc6ce7c709eb6ae7cf2963f50b5a73c656
             fix: "1"
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
