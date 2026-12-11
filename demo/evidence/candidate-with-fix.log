@@ -1,10 +1,10 @@
-GitHub job https://github.com/commitkin/demo-pandas-cython-build/actions/runs/48896191318/job/150375217443
+GitHub job https://github.com/commitkin/demo-pandas-cython-build/actions/runs/48896542058/job/150376415900
 Conclusion success
 Selected compiler, package and result lines
 
-  Created wheel for Cython: filename=cython-3.3.0a0-py3-none-any.whl size=1264811 sha256=97bba2fb005ff20db30535e837adc6c554c819770e5f719be93b8441b2b136ad
-isolated Cython: 3.3.0a0 /tmp/tmptmsqwhzu/build-env/lib/python3.13/site-packages/Cython/__init__.py
-pandas=1026aa1ba6d03bfcbfc6e8981c37f56823017c4c fix=1 isolated Cython wheel sha256=97bba2fb005ff20db30535e837adc6c554c819770e5f719be93b8441b2b136ad
+  Created wheel for Cython: filename=cython-3.3.0a0-py3-none-any.whl size=1264811 sha256=c56dbd92f3e7e1657902f90792eddd74666a60913396bdfee11cdfeaca40d633
+isolated Cython: 3.3.0a0 /tmp/tmp83ivpgp4/build-env/lib/python3.13/site-packages/Cython/__init__.py
+pandas=1026aa1ba6d03bfcbfc6e8981c37f56823017c4c fix=1 isolated Cython wheel sha256=c56dbd92f3e7e1657902f90792eddd74666a60913396bdfee11cdfeaca40d633
 C compiler for the host machine: cc (gcc 14.2.0 "cc (Alpine 14.2.0) 14.2.0")
 Cython compiler for the host machine: cython (cython 3.3.0)
 Host machine cpu family: x86_64
@@ -13,5 +13,5 @@ Host machine cpu family: x86_64
 [8/11] cc -Ipandas/_libs/parsers.cpython-313-x86_64-linux-musl.so.p -Ipandas/_libs -I../pandas/_libs -I../../build-env/lib/python3.13/site-packages/numpy/_core/include -I../pandas/_libs/include -I/opt/_internal/cpython-3.13.15/include/python3.13 -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -Wextra -Werror -std=c17 -O3 -DNPY_NO_DEPRECATED_API=0 -DCYTHON_USE_TYPE_SPECS=1 -DNPY_TARGET_VERSION=NPY_1_21_API_VERSION -fPIC -MD -MQ pandas/_libs/parsers.cpython-313-x86_64-linux-musl.so.p/src_parser_io.c.o -MF pandas/_libs/parsers.cpython-313-x86_64-linux-musl.so.p/src_parser_io.c.o.d -o pandas/_libs/parsers.cpython-313-x86_64-linux-musl.so.p/src_parser_io.c.o -c ../pandas/_libs/src/parser/io.c
 [9/11] cc  -o pandas/_libs/tslibs/tzconversion.cpython-313-x86_64-linux-musl.so pandas/_libs/tslibs/tzconversion.cpython-313-x86_64-linux-musl.so.p/meson-generated_tzconversion.pyx.c.o -Wl,--fatal-warnings -Wl,--as-needed -Wl,--allow-shlib-undefined -Wl,-O1 -shared -fPIC
 [10/11] cc -Ipandas/_libs/parsers.cpython-313-x86_64-linux-musl.so.p -Ipandas/_libs -I../pandas/_libs -I../../build-env/lib/python3.13/site-packages/numpy/_core/include -I../pandas/_libs/include -I/opt/_internal/cpython-3.13.15/include/python3.13 -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -Wextra -Werror -std=c17 -O3 -DNPY_NO_DEPRECATED_API=0 -DCYTHON_USE_TYPE_SPECS=1 -DNPY_TARGET_VERSION=NPY_1_21_API_VERSION -fPIC -MD -MQ pandas/_libs/parsers.cpython-313-x86_64-linux-musl.so.p/meson-generated_parsers.pyx.c.o -MF pandas/_libs/parsers.cpython-313-x86_64-linux-musl.so.p/meson-generated_parsers.pyx.c.o.d -o pandas/_libs/parsers.cpython-313-x86_64-linux-musl.so.p/meson-generated_parsers.pyx.c.o -c pandas/_libs/parsers.cpython-313-x86_64-linux-musl.so.p/parsers.pyx.c
-Ran 1 test in 28.327s
+Ran 1 test in 43.222s
 OK
