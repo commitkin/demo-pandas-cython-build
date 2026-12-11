@@ -1,0 +1,17 @@
+GitHub job https://github.com/commitkin/demo-pandas-cython-build/actions/runs/48896191318/job/150375217428
+Conclusion success
+Selected compiler, package and result lines
+
+  Created wheel for Cython: filename=cython-3.3.0a0-py3-none-any.whl size=1262620 sha256=f6b5456231f15c0bd89c82049371376611df4495011e56643f7aa5a6d863c313
+isolated Cython: 3.3.0a0 /tmp/tmp8400brqf/build-env/lib/python3.13/site-packages/Cython/__init__.py
+pandas=1026aa1ba6d03bfcbfc6e8981c37f56823017c4c fix=0 isolated Cython wheel sha256=f6b5456231f15c0bd89c82049371376611df4495011e56643f7aa5a6d863c313
+C compiler for the host machine: cc (gcc 14.2.0 "cc (Alpine 14.2.0) 14.2.0")
+Cython compiler for the host machine: cython (cython 3.3.0)
+Host machine cpu family: x86_64
+    werror    : true
+[7/11] cc -Ipandas/_libs/tslibs/tzconversion.cpython-313-x86_64-linux-musl.so.p -Ipandas/_libs/tslibs -I../pandas/_libs/tslibs -I../../build-env/lib/python3.13/site-packages/numpy/_core/include -I../pandas/_libs/include -I/opt/_internal/cpython-3.13.15/include/python3.13 -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -Wextra -Werror -std=c17 -O3 -DNPY_NO_DEPRECATED_API=0 -DCYTHON_USE_TYPE_SPECS=1 -DNPY_TARGET_VERSION=NPY_1_21_API_VERSION -fPIC -MD -MQ pandas/_libs/tslibs/tzconversion.cpython-313-x86_64-linux-musl.so.p/meson-generated_tzconversion.pyx.c.o -MF pandas/_libs/tslibs/tzconversion.cpython-313-x86_64-linux-musl.so.p/meson-generated_tzconversion.pyx.c.o.d -o pandas/_libs/tslibs/tzconversion.cpython-313-x86_64-linux-musl.so.p/meson-generated_tzconversion.pyx.c.o -c pandas/_libs/tslibs/tzconversion.cpython-313-x86_64-linux-musl.so.p/tzconversion.pyx.c
+[8/11] cc -Ipandas/_libs/parsers.cpython-313-x86_64-linux-musl.so.p -Ipandas/_libs -I../pandas/_libs -I../../build-env/lib/python3.13/site-packages/numpy/_core/include -I../pandas/_libs/include -I/opt/_internal/cpython-3.13.15/include/python3.13 -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -Wextra -Werror -std=c17 -O3 -DNPY_NO_DEPRECATED_API=0 -DCYTHON_USE_TYPE_SPECS=1 -DNPY_TARGET_VERSION=NPY_1_21_API_VERSION -fPIC -MD -MQ pandas/_libs/parsers.cpython-313-x86_64-linux-musl.so.p/src_parser_io.c.o -MF pandas/_libs/parsers.cpython-313-x86_64-linux-musl.so.p/src_parser_io.c.o.d -o pandas/_libs/parsers.cpython-313-x86_64-linux-musl.so.p/src_parser_io.c.o -c ../pandas/_libs/src/parser/io.c
+[9/11] cc  -o pandas/_libs/tslibs/tzconversion.cpython-313-x86_64-linux-musl.so pandas/_libs/tslibs/tzconversion.cpython-313-x86_64-linux-musl.so.p/meson-generated_tzconversion.pyx.c.o -Wl,--fatal-warnings -Wl,--as-needed -Wl,--allow-shlib-undefined -Wl,-O1 -shared -fPIC
+[10/11] cc -Ipandas/_libs/parsers.cpython-313-x86_64-linux-musl.so.p -Ipandas/_libs -I../pandas/_libs -I../../build-env/lib/python3.13/site-packages/numpy/_core/include -I../pandas/_libs/include -I/opt/_internal/cpython-3.13.15/include/python3.13 -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -Wextra -Werror -std=c17 -O3 -DNPY_NO_DEPRECATED_API=0 -DCYTHON_USE_TYPE_SPECS=1 -DNPY_TARGET_VERSION=NPY_1_21_API_VERSION -fPIC -MD -MQ pandas/_libs/parsers.cpython-313-x86_64-linux-musl.so.p/meson-generated_parsers.pyx.c.o -MF pandas/_libs/parsers.cpython-313-x86_64-linux-musl.so.p/meson-generated_parsers.pyx.c.o.d -o pandas/_libs/parsers.cpython-313-x86_64-linux-musl.so.p/meson-generated_parsers.pyx.c.o -c pandas/_libs/parsers.cpython-313-x86_64-linux-musl.so.p/parsers.pyx.c
+Ran 1 test in 42.538s
+OK
