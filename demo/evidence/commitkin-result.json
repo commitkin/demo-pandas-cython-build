@@ -1,0 +1,17 @@
+{
+  "execution": "01a26765-e08e-7e0c-8751-450608fa96e9",
+  "status": "regression",
+  "reason": "candidate_failed",
+  "check_run_id": 150376583305,
+  "app_id": 2043789,
+  "head_sha": "290d5c726b54d999865d0c990475fae87789a79d",
+  "base_sha": "db7a3968724f27ea6e2442ab908d97ea24e84054",
+  "proposed_merge_sha": "ca05e263e0601f46a81cb328c4528f841ad77325",
+  "consumer_sha": "3c7f9fefa0c74fe05e59b67f9a93a53ed9111e4f",
+  "workflow_run_id": 48896596870,
+  "workflow_job_id": 150376603325,
+  "pandas_sha": "1026aa1ba6d03bfcbfc6e8981c37f56823017c4c",
+  "upstream_base": "651d9142a432432276ce5451ead953d2c78e6c11",
+  "upstream_candidate": "69b400dc6ce7c709eb6ae7cf2963f50b5a73c656",
+  "pandas_fix": "db12163988ce45b88f8a2528491690af6ce55b27"
+}
