@@ -6,6 +6,7 @@ from pathlib import Path
 import shutil
 import subprocess
 import sys
+import sysconfig
 import tarfile
 import tempfile
 import tomllib
@@ -56,9 +57,8 @@ class PandasSourceBuild(unittest.TestCase):
             run(python, "-c", "import Cython,sys; print('isolated Cython:', Cython.__version__, Cython.__file__); assert Cython.__file__.startswith(sys.prefix + '/')", env=env)
             print(f"pandas={PANDAS} fix={os.environ.get('APPLY_PANDAS_FIX','0')} isolated Cython wheel sha256={expected}", flush=True)
             run("meson", "setup", "build", "--werror", "--wrap-mode=nodownload", cwd=pandas, env=env)
-            targets = json.loads((pandas/"build/meson-info/intro-targets.json").read_text())
-            outputs = [Path(t["filename"][0]).relative_to(pandas/"build") for t in targets if t["name"] in {"tzconversion","parsers"}]
-            self.assertEqual(len(outputs), 2)
+            suffix = sysconfig.get_config_var("EXT_SUFFIX")
+            outputs = [f"pandas/_libs/tslibs/tzconversion{suffix}", f"pandas/_libs/parsers{suffix}"]
             proc = subprocess.run(["ninja", "-C", "build", "-v", "-j2", "-k0", *outputs], cwd=pandas, env=env,
                                   stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
             print(proc.stdout, flush=True)
